@@ -33,6 +33,7 @@
   <project path="external/sqlite" name="LineageOS/android_external_sqlite" groups="pdk" remote="lineageos" />
   <project path="external/tinycompress" name="LineageOS/android_external_tinycompress" groups="pdk" remote="lineageos" />
   <project path="external/v4l2_codec2" name="LineageOS/android_external_v4l2_codec2" groups="pdk" remote="lineageos" />
+  <project path="external/wpa_supplicant_8" name="pos-gm/android_external_wpa_supplicant_8" groups="pdk" remote="github" />
   <project path="external/zstd" name="LineageOS/android_external_zstd" groups="pdk" remote="lineageos" />
   <project path="frameworks/av" name="pos-gm/android_frameworks_av" groups="pdk,sysui-studio" remote="github" />
   <project path="frameworks/base" name="pos-gm/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
@@ -56,8 +57,11 @@
   <project path="packages/apps/CertInstaller" name="LineageOS/android_packages_apps_CertInstaller" groups="pdk" remote="lineageos" />
   <project path="packages/apps/KeyChain" name="LineageOS/android_packages_apps_KeyChain" groups="pdk" remote="lineageos" />
   <project path="packages/apps/DolbyAtmos" name="pos-gm/android_packages_apps_DolbyAtmos" remote="github" />
+  <project path="packages/apps/ManagedProvisioning" name="LineageOS/android_packages_apps_ManagedProvisioning" groups="pdk-fs" remote="lineageos" />
+  <project path="packages/providers/DownloadProvider" name="pos-gm/android_packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/providers/MediaProvider" name="pos-gm/android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/providers/ContactsProvider" name="pos-gm/android_packages_providers_ContactsProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/providers/TelephonyProvider" name="pos-gm/android_packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/modules/adb" name="LineageOS/android_packages_modules_adb" groups="pdk" remote="lineageos" />
   <project path="packages/modules/Virtualization" name="LineageOS/android_packages_modules_Virtualization" groups="pdk" remote="lineageos" />
   <project path="packages/modules/Bluetooth" name="LineageOS/android_packages_modules_Bluetooth" groups="pdk" remote="lineageos" />
@@ -69,6 +73,7 @@
   <project path="packages/modules/UprobeStats" name="LineageOS/android_packages_modules_UprobeStats" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
   <project path="packages/modules/Wifi" name="pos-gm/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
   <project path="packages/modules/Uwb" name="LineageOS/android_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
+  <project path="packages/services/BuiltInPrintService" name="LineageOS/android_packages_services_BuiltInPrintService" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
   <project path="packages/services/DeviceAsWebcam" name="LineageOS/android_packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
   <project path="packages/services/Telecomm" name="pos-gm/android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/services/Telephony" name="pos-gm/android_packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="github" />
@@ -78,6 +83,8 @@
   <project path="system/extras" name="LineageOS/android_system_extras" groups="pdk" remote="lineageos" />
   <project path="system/incremental_delivery" name="LineageOS/android_system_incremental_delivery" groups="pdk" remote="lineageos" />
   <project path="system/logging" name="pos-gm/android_system_logging" groups="pdk" remote="github" />
+  <project path="system/libfmq" name="LineageOS/android_system_libfmq" groups="pdk" remote="lineageos" />
+  <project path="system/libufdt" name="LineageOS/android_system_libufdt" groups="pdk" remote="lineageos" />
   <project path="system/libziparchive" name="LineageOS/android_system_libziparchive" groups="pdk" remote="lineageos" />
   <project path="system/media" name="LineageOS/android_system_media" groups="pdk" remote="lineageos" />
   <project path="system/memory/libmeminfo" name="pos-gm/android_system_memory_libmeminfo" groups="pdk" remote="github" />

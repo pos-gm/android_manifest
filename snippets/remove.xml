@@ -28,6 +28,7 @@
   <remove-project name="platform/external/tinycompress" />
   <remove-project name="platform/external/v4l2_codec2" />
   <remove-project name="platform/external/zstd" />
+  <remove-project name="platform/external/wpa_supplicant_8" />
   <remove-project name="platform/frameworks/av" />
   <remove-project name="platform/frameworks/base" />
   <remove-project name="platform/frameworks/native" />
@@ -44,9 +45,12 @@
   <remove-project name="platform/packages/apps/CertInstaller" />
   <remove-project name="platform/packages/apps/DocumentsUI" />
   <remove-project name="platform/packages/apps/KeyChain" />
+  <remove-project name="platform/packages/apps/ManagedProvisioning" />
   <remove-project name="platform/packages/apps/Settings" />
   <remove-project name="platform/packages/providers/ContactsProvider" />
+  <remove-project name="platform/packages/providers/DownloadProvider" />
   <remove-project name="platform/packages/providers/MediaProvider" />
+  <remove-project name="platform/packages/providers/TelephonyProvider" />
   <remove-project name="platform/packages/modules/common" />
   <remove-project name="platform/packages/modules/adb" />
   <remove-project name="platform/packages/modules/Bluetooth" />
@@ -58,6 +62,7 @@
   <remove-project name="platform/packages/modules/Virtualization" />
   <remove-project name="platform/packages/modules/Wifi" />
   <remove-project name="platform/packages/modules/Uwb" />
+  <remove-project name="platform/packages/services/BuiltInPrintService" />
   <remove-project name="platform/packages/services/DeviceAsWebcam" />
   <remove-project name="platform/packages/services/Telecomm" />
   <remove-project name="platform/packages/services/Telephony" />
@@ -67,6 +72,8 @@
   <remove-project name="platform/system/extras" />
   <remove-project name="platform/system/incremental_delivery" />
   <remove-project name="platform/system/logging" />
+  <remove-project name="platform/system/libfmq" />
+  <remove-project name="platform/system/libufdt" />
   <remove-project name="platform/system/libziparchive" />
   <remove-project name="platform/system/media" />
   <remove-project name="platform/system/memory/libmeminfo" />
