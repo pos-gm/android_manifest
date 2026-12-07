@@ -61,6 +61,7 @@
   <project path="packages/modules/CellBroadcastService" name="LineageOS/android_packages_modules_CellBroadcastService" groups="pdk" remote="lineageos" />
   <project path="packages/modules/CrashRecovery" name="LineageOS/android_packages_modules_CrashRecovery" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
   <project path="packages/modules/IntentResolver" name="LineageOS/android_packages_modules_IntentResolver" groups="pdk,sysui-studio" remote="lineageos" />
+  <project path="packages/modules/ImsStack" name="LineageOS/android_packages_modules_ImsStack" groups="pdk" remote="lineageos" />
   <project path="packages/modules/Media" name="LineageOS/android_packages_modules_Media" groups="pdk" remote="lineageos" />
   <project path="packages/modules/NeuralNetworks" name="LineageOS/android_packages_modules_NeuralNetworks" groups="pdk-cw-fs,pdk-fs" remote="lineageos" />
   <project path="packages/modules/Profiling" name="LineageOS/android_packages_modules_Profiling" groups="pdk" remote="lineageos" />
